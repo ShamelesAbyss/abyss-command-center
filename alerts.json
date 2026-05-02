@@ -1,0 +1,10 @@
+{
+  "hype_above": 50.0,
+  "hype_below": 20.0,
+  "btc_above": 120000.0,
+  "btc_below": 90000.0,
+  "eth_above": 6000.0,
+  "eth_below": 2500.0,
+  "rpc_latency_ms_above": 1500,
+  "wallet_hype_below": 1.0
+}

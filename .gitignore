@@ -1,0 +1,6 @@
+target/
+.env
+*.log
+
+wallets.txt
+projects.txt
